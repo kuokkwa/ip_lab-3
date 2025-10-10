@@ -14,15 +14,6 @@ function App() {
     },{
       picture: 'p3.jpg',
       name: 'painting 3',
-    },{
-      picture: 'p1.jpg',
-      name: 'painting 1',
-    },{
-      picture: 'p2.jpg',
-      name: 'painting 2',
-    },{
-      picture: 'p3.jpg',
-      name: 'painting 3',
     }
   ]
 )
@@ -56,7 +47,6 @@ function App() {
             </td>
           </tbody>
         </table>
-        
       </header>
     </div>
   );
